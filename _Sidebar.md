@@ -1,10 +1,10 @@
 ## DeviceHelper
-- getPUIVersion
-- getDeviceType
-- getSN
-- silentInstall
-- silentUninstall
-- killApp
+- [getPUIVersion](https://github.com/ning0825/examSimulator/wiki/DeviceHelper#string-getpuiversion)
+- [getDeviceType]()
+- [getSN](https://github.com/ning0825/examSimulator/wiki/DeviceHelper#string-getsn)
+- [silentInstall](https://github.com/ning0825/examSimulator/wiki/DeviceHelper#void-silentinstall)
+- [silentUninstall](https://github.com/ning0825/examSimulator/wiki/DeviceHelper#void-silentinstall)
+- [killApp](https://github.com/ning0825/examSimulator/wiki/DeviceHelper#void-killappstring-packagename)
 - [launch](https://github.com/ning0825/examSimulator/wiki/DeviceHelper#getpuiversion)
 - goToApp
 - startVRShell
