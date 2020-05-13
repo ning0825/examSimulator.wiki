@@ -5,7 +5,7 @@
 - silentInstall
 - silentUninstall
 - killApp
-- launch
+- [launch](https://github.com/ning0825/examSimulator/wiki/DeviceHelper#getpuiversion)
 - goToApp
 - startVRShell
 - getAppsString
