@@ -1,11 +1,11 @@
-### String getPUIVersion()
-Get PUI version of device.    
+### String getPUIVersion() 🔴
+Get PUI version of device. 🔴   
 **parameter:**     
 null    
 **return:**     
 PUI version, e.g. 3.4.0.
 
-### String getDeviceType()
+### String getDeviceType() 
 Get Device model.    
 **parameter:**    
 null    
